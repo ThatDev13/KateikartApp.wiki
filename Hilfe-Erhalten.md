@@ -1,4 +1,4 @@
-🏠 - [Zurück zu Dokumentationen](dokumentationen)
+🏠 - [Zurück zu Dokumentationen](Dokumentation)
 ***
 ## 🎧 - Hilfe Erhalten
 
