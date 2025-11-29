@@ -1,3 +1,3 @@
 Willkommen im KarteikartApp Wiki!
 ***
-👋 - [Dokumentationen](url)
+👋 - [Dokumentationen](dokumentation)
